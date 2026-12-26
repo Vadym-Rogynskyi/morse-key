@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morse Key</title>
+<meta name="description" content="Learn Morse code by ear and by thumb, with a real telegraph key, a paper tape and a coach that adds one letter at a time.">
+<meta property="og:title" content="Morse Key">
+<meta property="og:description" content="Learn Morse code by ear and by thumb, with a real telegraph key, a paper tape and a coach that adds one letter at a time.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/morse-key/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/morse-key/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D8A21B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Morse Key</h1><label>Speed <input type="range" id="sp" min="5" max="30" value="14"><span id="sl">14 wpm</span></label></header><div class="tape"><canvas id="tp" role="img" aria-label="Paper tape"></canvas></div>
+<div class="d"><section class="k"><div id="rx" aria-live="polite">Hold the key, or your space bar</div><svg id="key" viewBox="0 0 360 200" role="button" tabindex="0" aria-label="Telegraph key"><rect x="20" y="160" width="320" height="24" fill="#6b3f1d"/><rect x="225" y="112" width="50" height="50" fill="#a87a14"/><rect x="70" y="140" width="34" height="20" fill="#a87a14"/><g id="arm"><rect x="60" y="112" width="260" height="14" rx="4" fill="#e7b93a"/><rect x="80" y="122" width="12" height="12" fill="#c9c4b4"/><rect x="66" y="92" width="40" height="22" fill="#8a6310"/><ellipse cx="86" cy="80" rx="46" ry="15" fill="#fdf3cf"/><circle cx="250" cy="119" r="9" fill="#6e5210"/></g></svg><div style="display:flex;gap:10px"><button class="b v" id="bk">Rub out</button><button class="b v" id="cr">Clear</button></div></section>
+<section><h2>Coach</h2><p id="cm"></p><div class="q" id="q" aria-live="polite">?</div><button class="b" id="pl">Play it</button><div class="ops" id="op"></div><p id="ln"></p></section></div>
+<section style="padding:28px clamp(16px,4vw,48px)"><h2>Send a message</h2><textarea id="tx" aria-label="Message">Meet me under the station clock at nine</textarea><p id="mo" style="word-break:break-word;margin:10px 0"></p><button class="b" id="sd" aria-pressed="false">Send it</button></section><section class="al" id="al" aria-label="Alphabet"></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
